@@ -34,7 +34,7 @@
 ## 🖼️ Примеры из отчета
 
 <div align="center">
-<img src="docs/list-1.jpg" height="300" alt="Отчет 1. Лист 1">&nbsp;<img src="docs/list-2.jpg" height="300" alt="Отчет 2. Лист 1">
+<img src="docs/list-1.jpg" height="400" alt="Отчет 1. Лист 1">&nbsp;<img src="docs/list-2.jpg" height="400" alt="Отчет 2. Лист 1">
 </div>
 
 ## Возможности
